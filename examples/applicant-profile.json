@@ -1,0 +1,51 @@
+{
+  "protocol": "open-opportunity",
+  "version": "0.1",
+  "type": "ApplicantProfile",
+  "updatedAt": "2026-12-10T15:00:00Z",
+  "contact": {
+    "name": "Amina Example",
+    "email": "amina@example.org",
+    "countryOfResidence": "KE",
+    "dateOfBirth": "2006-04-02"
+  },
+  "education": [
+    {
+      "institution": "Example Secondary School",
+      "level": "secondary",
+      "expectedCompletion": "2027-06"
+    }
+  ],
+  "answers": {
+    "oo:statement.short": {
+      "text": "I am a final-year student in Nairobi. I taught myself to code on a shared school laptop and now run a coding club for younger students.",
+      "wordCount": 27,
+      "writtenAt": "2026-11-02"
+    },
+    "oo:leadership": {
+      "text": "In January I started a coding club with four friends. By June it had 40 members and two teachers asked to join.",
+      "wordCount": 22,
+      "writtenAt": "2026-11-02"
+    }
+  },
+  "documents": [
+    {
+      "bankId": "oo:cv",
+      "name": "cv.pdf",
+      "mediaType": "application/pdf",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "credentials": [],
+  "consents": [
+    {
+      "host": "https://apply.example.org",
+      "opportunityId": "d097e592-acdc-5738-abf5-e961d09781ee",
+      "fields": [
+        "contact",
+        "oo:leadership"
+      ],
+      "grantedAt": "2026-12-10T15:02:00Z"
+    }
+  ]
+}

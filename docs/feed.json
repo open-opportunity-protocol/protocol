@@ -1,0 +1,2497 @@
+{
+  "status": 200,
+  "message": "Success",
+  "items": [
+    {
+      "id": "5868dcf5-1137-5d25-baba-1d5c8ecf5eec",
+      "title": "Davidson Fellows Scholarship 2027",
+      "status": {
+        "value": "open"
+      },
+      "description": "The Davidson Institute, a Nevada nonprofit that supports profoundly gifted young people, awards $100,000, $50,000 and $25,000 scholarships to students 18 or younger who have already completed a significant piece of work. Projects are judged by independent experts against a college graduate level bar, in Science, Technology, Engineering, Mathematics, Literature, Music, Philosophy or Outside the Box.\n\n**What you get:**\n- A scholarship of $100,000, $50,000 or $25,000, set by the judges\n- Recognition as a Davidson Fellow at an awards reception in Washington, DC in September\n- Travel and lodging for the reception paid by the Institute, for you and one parent or guardian\n- Scholarship money usable at an accredited institution for 10 years from the award\n\n**What you'll do:**\n- Submit a short project description first, which staff check for eligibility within 1 to 2 business days\n- Then upload your category requirements and send forms to two nominators and one parent\n- If named a Fellow, attend the awards events in Washington, DC with a parent or guardian\n\n**Key dates:**\n- Applications close February 17, 2027, 11:59pm Pacific Time\n- All applicants are notified on or before July 15\n- Awards reception in Washington, DC in September\n\n**More information:**\n- Two person teams can apply but must email DavidsonFellows@DavidsonGifted.org before starting, and split the money evenly\n- Community service projects, arts projects such as photography, sculpture and film, and projects with live vertebrates are not eligible",
+      "funders": {
+        "primary": {
+          "id": "88dcec9e-5cf1-5864-ac1f-4da73f3ae2ba",
+          "name": "Davidson Institute"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-17",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "scholarship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://davidsoninstitutefellows.submittable.com/submit/df2c9f95-7794-4c1a-ab46-5ef6941bdc20/2027-davidson-fellows-scholarship-application"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/Los_Angeles"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "max": 18
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "countries": [
+              "US"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": true
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A scholarship of $100,000, $50,000 or $25,000, level set by independent judges",
+            "Recognition as a Davidson Fellow at an awards reception in Washington, DC in September",
+            "Travel and lodging for the reception provided by the Institute, for the Fellow and one parent or guardian",
+            "Money available for 10 years from the award, for study at an accredited institution"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Students 18 or younger who have completed a significant piece of work at or close to college graduate level, in Science, Technology, Engineering, Mathematics, Literature, Music, Philosophy or Outside the Box."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "18 or younger as of the application deadline; no minimum age",
+            "U.S. citizen or Permanent Resident residing in the United States, or stationed overseas due to active U.S. military duty",
+            "Completed a significant piece of work in one of the categories, at or close to college graduate level",
+            "Able to show the work is your own creation",
+            "Able to attend the awards events with at least one parent or guardian",
+            "Two nominators required; one parent approval form; teams of up to two, both members eligible"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-13",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.706Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.706Z"
+    },
+    {
+      "id": "228f88d0-e459-5e7d-be3a-35cbf28d3e9b",
+      "title": "TaiwanICDF International Higher Education Scholarship Program",
+      "status": {
+        "value": "open"
+      },
+      "description": "The International Cooperation and Development Fund (TaiwanICDF), Taiwan's development aid agency, offers full scholarships for students from its partner countries to take an English-taught bachelor's, master's or PhD degree at a partner university in Taiwan. For the 2027 intake there are 35 approved programmes, in fields such as AI and semiconductors, public health, agriculture, environment, business and education. You apply twice: once to TaiwanICDF online and once to the university itself.",
+      "funders": {
+        "primary": {
+          "id": "055c807f-ba63-5d58-a0d7-76f96bf3dd32",
+          "name": "International Cooperation and Development Fund (TaiwanICDF)"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-03-15",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.icdf.org.tw/wSite/np?ctNode=31562&mp=2",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "scholarship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://web.icdf.org.tw/ICDF_TSP/WelcomeStart.aspx"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Asia/Taipei"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Round-trip economy airfare to Taiwan, arranged by TaiwanICDF",
+            "Tuition and credit fees required by your university",
+            "Student dormitory housing",
+            "Accident and medical insurance for the whole programme",
+            "Required textbooks, with approval from your institute director",
+            "A monthly allowance of NT$15,000 (bachelor's), NT$18,000 (master's) or NT$20,000 (PhD)"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Nationals of the 52 TaiwanICDF beneficiary countries who meet the admission requirements of an approved 2027 programme. Bachelor's programmes are open only to nationals of countries with diplomatic relations with Taiwan."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "National of one of the 52 beneficiary countries for 2027: Belize, Guatemala, Mexico, Haiti, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Argentina, Bolivia, Brazil, Colombia, Ecuador, Paraguay, Peru, Uruguay, Albania, Bosnia and Herzegovina, Hungary, Kosovo, Latvia, Montenegro, North Macedonia, Poland, Serbia, Cote d'Ivoire, Djibouti, Eswatini, Ethiopia, Kenya, Senegal, South Africa, Somaliland, Tanzania, Uganda, Fiji, India, Indonesia, Laos, Malaysia, Marshall Islands, Myanmar, Palau, Philippines, Sri Lanka, Thailand, Timor-Leste, Tuvalu, Vietnam, Jordan, Mongolia, Russia, Turkiye",
+            "Bachelor's programmes are only for nationals of Taiwan's diplomatic allies: Belize, Guatemala, Haiti, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Paraguay, Eswatini, Marshall Islands, Palau and Tuvalu",
+            "Not a Taiwan (ROC) national or overseas compatriot student",
+            "Meet the admission requirements of one approved 2027 programme; you may apply to only one programme at one TICA university each year",
+            "Complete the TaiwanICDF online application and the university's own admission process, and follow any instructions from the Taiwan embassy or representative office in your country",
+            "No TaiwanICDF age limit and no TaiwanICDF English test requirement, though your programme may set its own",
+            "Past holders of a TaiwanICDF, MOFA Taiwan or MOE scholarship must have graduated before applying again"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-02",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.714Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.714Z"
+    },
+    {
+      "id": "e7e4031a-3abd-54a0-96c3-c377795910c5",
+      "title": "Mauritius Africa Scholarship Scheme 2027",
+      "status": {
+        "value": "open"
+      },
+      "description": "The Government of Mauritius, through its Ministry of Tertiary Education, Science and Research, offers scholarships to citizens of African Union and African Commonwealth countries for full-time, on-campus study at a public university or institute in Mauritius. It covers diplomas, undergraduate degrees, MPhil and PhD programmes starting in 2027. You do not apply to Mauritius directly: your application goes through the official nominating agency in your own country, usually part of the Ministry of Education, which shortlists up to 15 candidates.",
+      "funders": {
+        "primary": {
+          "id": "1796a675-1a2d-5357-aea5-01bb9ddf11d7",
+          "name": "Ministry of Tertiary Education, Science and Research, Government of Mauritius"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-03-17",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://tertiaryeducation.govmu.org/te/index.php/mass/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "scholarship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/APPLICATION-FORM-MASS-2027-final-1.pdf"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Indian/Mauritius"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "partial"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18,
+            "max": 39
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "regions": [
+              "Africa"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Tuition and study-related fees paid directly to the university, up to MUR 100,000 a year for students from SADC countries and MUR 160,000 a year for students from other countries",
+            "A monthly living allowance of MUR 16,500, described by the Ministry as part support",
+            "Return airfare by the most economical route, reimbursed",
+            "Funding for up to three years for a diploma, four years for an undergraduate degree, and three years plus six months for a PhD"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Resident citizens of active African Union member states or African Commonwealth countries who have applied for a full-time, on-campus diploma, degree, MPhil or PhD at a public higher education institution in Mauritius for the academic year starting in 2027."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Resident citizen of an active African Union member state or an African Commonwealth country",
+            "Undergraduate and diploma: above 18 and not yet 26 on 1 January 2028",
+            "MPhil and PhD: not yet 40 on 1 January 2028",
+            "Must have applied for a full-time, on-campus programme at a public higher education institution in Mauritius for 2027, with an offer letter or a receipt for the university's application fee",
+            "Diploma applicants need at least five O Level credits or equivalent, including English; applicants who already hold a diploma are not considered",
+            "MPhil and MPhil/PhD applicants need at least an upper second class degree; postgraduate applicants also need a supervisor's written consent and an abridged research proposal",
+            "Must be nominated by the official nominating agency in their country of citizenship"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-01",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.714Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.714Z"
+    },
+    {
+      "id": "09fd82b9-6c6f-5693-8747-e2a1c49882f1",
+      "title": "GLOBED Erasmus Mundus Scholarship",
+      "status": {
+        "value": "open"
+      },
+      "description": "GLOBED, the Erasmus Mundus Joint Master in Education Policies for Global Development, is a two-year, full-time Master's run by four European universities, led by the Universitat Autònoma de Barcelona. For Edition XII (2027 to 2029), the best-ranked applicants receive an Erasmus Mundus scholarship that pays 1,400 euros a month and covers registration at all four universities and worldwide health insurance. Students move between Barcelona, a second-semester university (Glasgow, Cyprus or Bremen), an internship with a partner organisation and their own fieldwork.\n\n**What you get:**\n- 1,400 euros a month for the full two years, covering subsistence, mobility and installation costs\n- Registration at all four consortium universities covered\n- Worldwide health insurance for 24 months\n- A joint Master's degree worth 120 ECTS\n- Up to 24 scholarships per edition, including regional scholarships and two for students with special needs\n\n**What you'll do:**\n- Semester one at the Universitat Autònoma de Barcelona\n- Semester two of electives at the University of Glasgow, the University of Cyprus or the University of Bremen\n- Semester three: an internship with one of more than 50 associate partners, a remote regional specialisation course (Asia, Sub Saharan Africa, the Mediterranean, or Latin America and the Caribbean), fieldwork and a Winter School in Cyprus\n- Semester four: write a thesis, which can take the form of an academic article or policy report\n\n**Key dates:**\n- Erasmus Mundus scholarship call opens 12 January 2027\n- Call closes 12 February 2027 at 11:59 PM CET\n- Selection committee evaluates applications 15 February to 26 March\n- Provisional list of selected students mid April; appeals 12 to 16 April\n- Online interviews 19 to 23 April; final list shared 28 April\n- Applicants not selected for a scholarship can reapply as self-funded students in a later call\n\n**More information:**\n- Apply through the Universitat Autònoma de Barcelona application portal, which lists the programme only once the call opens; full steps on the How to apply page\n- Read the FAQ before applying: CVs not in Europass format and motivation letters over one page are rejected automatically",
+      "funders": {
+        "primary": {
+          "id": "10155787-87d7-5135-b5f8-baa22edf201e",
+          "name": "GLOBED Consortium (Universitat Autònoma de Barcelona, University of Glasgow, University of Bremen, University of Cyprus)"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-12",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://globed.eu/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "scholarship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://globed.eu/admission-selection/"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Europe/Madrid"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "1,400 euros a month for the two-year programme, covering subsistence, mobility and installation costs",
+            "Registration at all four consortium universities covered",
+            "Worldwide health insurance for 24 months",
+            "A 120 ECTS Erasmus Mundus joint Master's degree"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Graduates, or students in the final year of a Bachelor's, with a background in education, sociology, anthropology, political science, human geography, international relations or development, who want to work on education policy and international development. All nationalities are welcome."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "A Bachelor's degree of at least three years (180 ECTS) in Educational Sciences or a relevant field, preferably Sociology, Social or Cultural Anthropology, Political Sciences, Human Geography or International Relations; other fields can apply and the Selection Board decides",
+            "Final-year Bachelor's students may apply and receive conditional admission",
+            "Minimum grade average of 7/10 (C) or GPA of 2.75/4",
+            "English at C1: IELTS Academic 7.0 (6.0 each element, 6.5 writing), TOEFL 90 (24 writing) or Cambridge C1; waivers for some applicants, and the certificate can follow later",
+            "Copy of a valid passport and a Europass CV (other CV formats are not accepted)",
+            "One-page motivation letter, Times New Roman 11, 1.5 spacing",
+            "Contact details for two recommenders (no letters)",
+            "Erasmus sworn declaration for scholarship applicants",
+            "All nationalities welcome, but applicants from countries not recognised by Spain cannot take part because of visa issues"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-12",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.715Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.715Z"
+    },
+    {
+      "id": "d097e592-acdc-5738-abf5-e961d09781ee",
+      "title": "International Youth Fellowship 2027-2028",
+      "status": {
+        "value": "open"
+      },
+      "description": "Aga Khan Foundation Canada runs this nine-month fellowship for recent graduates and young professionals from Canada who want hands-on experience in international development. Fellows train for about three weeks in Ottawa, then spend eight months in Africa or Asia working with agencies and partners of the Aga Khan Development Network. Almost 600 people have taken part since 1989.",
+      "funders": {
+        "primary": {
+          "id": "bec172aa-cbb8-5254-b3fe-ca363eb9d1e6",
+          "name": "Aga Khan Foundation Canada"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-01",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.akfc.ca/get-involved/youth-fellows/apply-youth-fellows/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "fellowship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://akfc.submittable.com/submit/374513/international-youth-fellowship-2027"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/Toronto"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "partial"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18,
+            "max": 30
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "countries": [
+              "CA"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": true
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "An eight-month overseas placement in Africa or Asia with an Aga Khan Development Network agency or partner; for 2027-2028 host countries might include Kenya, the Kyrgyz Republic, Pakistan or Tanzania",
+            "Travel, accommodation, vaccinations and health insurance covered by AKFC, plus a modest stipend for living costs",
+            "A pre-departure training in international development, online and then in person in Ottawa, covering programme design, results-based management, monitoring and evaluation, gender equality, climate change, communication and personal security",
+            "A mentor from the fellowship alumni for the length of your placement"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Canadian citizens and permanent residents aged 30 or under with at least a bachelor's degree and a demonstrated commitment to international development."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Be a Canadian citizen or permanent resident",
+            "Be 30 years of age or under on or before February 1, 2027",
+            "Hold at least a bachelor's degree from a recognized institution by April 30, 2027, with a record of strong academic performance",
+            "Not be enrolled in any educational program for the length of the fellowship (May 2027 to February 2028)",
+            "Show a commitment to international development through volunteer, professional or academic experience",
+            "Be fluent in English",
+            "Submit all required documents, including CV, degrees, transcripts and two references",
+            "Past AKFC Fellows cannot apply again"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-09",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.716Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.716Z"
+    },
+    {
+      "id": "ee77295f-eb31-5997-953b-4b5cd6413274",
+      "title": "ARUA Early Career Research Fellowship Programme (Cohort 3, 2027)",
+      "status": {
+        "value": "open"
+      },
+      "description": "The African Research Universities Alliance (ARUA), with support from the Mastercard Foundation, is recruiting 40 early-career African researchers with a PhD for six-month residential research fellowships. Fellows are hosted outside their home country at an institution linked to one of ARUA's 13 Centres of Excellence or 22 Africa-Europe Clusters of Research Excellence, working with a mentor on research tied to that centre's themes, from water and climate to public health, AI and governance. At least 70 percent of places go to women.",
+      "funders": {
+        "primary": {
+          "id": "b6102dfc-83a6-5c82-9d03-6cb554219f8a",
+          "name": "African Research Universities Alliance (ARUA)"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-15",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://arua.org/early-career-research-fellowships/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "fellowship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://arua.org/early-career-research-fellowships/"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "UTC"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "max": 35
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "regions": [
+              "Africa"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A monthly stipend of US$2,000 for six months",
+            "A modest accommodation allowance",
+            "A return air ticket to the host institution",
+            "An extra 30 percent of the monthly stipend for eligible women fellows with young children, for childcare",
+            "Office space and a research environment at the host centre, plus an assigned mentor"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Early-career African researchers who already hold a PhD, aged 35 or under, especially women."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "African nationals only",
+            "Must hold a PhD in a discipline relevant to the chosen ARUA Centre of Excellence or Africa-Europe Cluster",
+            "35 or younger at the time of application; women over 35 may seek an exemption under ARUA's age-limit criteria",
+            "Ideally young faculty or researchers at an ARUA member university, but candidates from non-ARUA universities may also apply",
+            "Female postdoctoral fellows may be considered in limited cases",
+            "Must be engaged in an ongoing research project with data already available, and able to spend six months away and then return to the home institution",
+            "Application needs a cover letter, CV with two referees, a home institution support letter, proof of PhD, a concept note of up to 1,500 words, two writing samples (not thesis chapters) and a passport biodata page"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-26",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.716Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.716Z"
+    },
+    {
+      "id": "3422363d-c59c-5c56-b739-91ef741efebe",
+      "title": "WHOI Summer Student Fellowship (Summer 2027)",
+      "status": {
+        "value": "open"
+      },
+      "description": "The Woods Hole Oceanographic Institution in Massachusetts runs a paid summer research fellowship for undergraduates in their final summer before graduating. Each fellow spends 10 to 12 weeks on an independent research project in ocean science, oceanographic engineering or marine policy, guided by a WHOI scientist or a researcher at the US Geological Survey's Woods Hole centre. International students can apply.",
+      "funders": {
+        "primary": {
+          "id": "2085c681-c73c-5106-b46c-4cd6b13150f9",
+          "name": "Woods Hole Oceanographic Institution (WHOI)"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-01",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "fellowship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://apply.whoi.edu/apply/?sr=62a67d75-da6d-4096-a44a-dc44ceb36e6d"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/New_York"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A stipend of $743 a week for the 10 to 12 week programme (summer 2027 rate)",
+            "A travel allowance of up to $740 towards the round trip to Woods Hole",
+            "WHOI housing, usually a shared room in a shared unit with a full kitchen",
+            "Help from WHOI's Foreign National Advisor with J-1 visa paperwork for international fellows",
+            "A one-day sampling cruise aboard the research vessel R/V Tioga"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Undergraduates from any country who will have finished their junior (third) year by the start of the summer and have not yet graduated, studying science, engineering, mathematics or marine policy with at least a tentative interest in the ocean."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Undergraduate students who will have completed their junior year by the start of the fellowship",
+            "Students who will graduate before the fellowship begins are not eligible",
+            "Students in a three year bachelor's degree (such as in the UK) must be in their second year; students in a five year combined bachelor's and master's must be in their third year",
+            "Any field of science or engineering, including biology, chemistry, engineering, geology, geophysics, mathematics, meteorology, physics, oceanography and marine policy, with at least a tentative interest in ocean science, oceanographic engineering or marine policy",
+            "International students may apply; participation depends on visa, travel and research security restrictions, and proof of English proficiency is needed for the J-1 visa",
+            "Apply online with a CV or resume, an unofficial transcript, five short essay answers (200 words each) and two letters of recommendation"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-09",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.717Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.717Z"
+    },
+    {
+      "id": "2901fe37-f659-53a9-b923-45aee74e27f7",
+      "title": "Technovation Challenge 2027 (Girls Track)",
+      "status": {
+        "value": "open"
+      },
+      "description": "Technovation, a US nonprofit, runs the Technovation Challenge, a free season in which teams of one to five students aged 8 to 18 find a real problem in their community and build a working tech solution for it, using code and or AI, along with a business plan and a pitch. Teams work with an adult mentor from October to May and submit to a global competition judged in three rounds. The Girls Track is for girls and for nonbinary, transgender and gender nonconforming students who want a female-identified team environment; its 15 finalist teams are flown to the World Summit, where one Grand Prize winner per division is named.",
+      "funders": {
+        "primary": {
+          "id": "8043fdd9-a17d-5801-bc73-2011727aed25",
+          "name": "Technovation"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-03-11",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://technovationchallenge.org/competition/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "competition"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://my.technovationchallenge.org/signup"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "UTC"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "none"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 8,
+            "max": 18
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A free curriculum of 40 or more hours on coding, AI, product design and entrepreneurship",
+            "Feedback from volunteer judges on every submitted project",
+            "Regional Honors: a $250 educational stipend for each team member (30 teams in 2027)",
+            "Finalists (15 Girls Track teams): a $500 educational stipend per person, plus free travel and accommodation for the whole team to the World Summit, which Technovation values at more than $10,000 per team",
+            "Grand Prize winners (one per division): a $750 educational stipend per person, in place of the $500"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Students aged 8 to 18 anywhere in the world who want to build technology that solves a problem in their community. No coding experience is needed and there is no selection process: teams self-select and register."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Aged 8 to 18; divisions are set by the oldest team member's age on 1 August 2027: Beginner 8 to 12, Junior 13 to 15, Senior 16 to 18",
+            "Girls Track: students who identify as female, transgender, nonbinary or gender nonconforming, in a female-identified team",
+            "Teams of 1 to 5 students; each student can be on one team only",
+            "A parent or guardian signs a consent form; for the Beginner division the parent creates the account",
+            "Written submission items must be in English; videos in other languages need English subtitles",
+            "Teams must register by 11 March 2027 to submit"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-03",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.718Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.718Z"
+    },
+    {
+      "id": "bc05624d-9060-574b-9bdb-06c4cee6d318",
+      "title": "Orwell Youth Prize Writing Competition",
+      "status": {
+        "value": "open"
+      },
+      "description": "The Orwell Foundation runs the Orwell Youth Prize, which uses George Orwell's writing to get secondary school students writing about their own ideas and experiences. This year's theme is 'Acts of Courage', and you can respond in any form you like, from journalism and essays to poems, plays and video game design concepts. Everyone who enters by 3 March 2027 is offered personalised feedback on their draft before the final deadline.\n\n**What you get:**\n- Free personalised feedback on a first draft from experienced volunteer readers, if you enter by 3 March 2027\n- For winners: a £100 cash prize, a certificate, and Orwell's complete works for you and for your school, courtesy of Penguin Books\n- One winning entry published in print in The Observer, and all winning entries published digitally\n- Selected winners invited to join The Observer's Journalism School for 2027\n- Winners and runners up invited to the Orwell Prize ceremony in London in June 2027 and to join the Orwell Youth Fellows\n- Runners up receive a copy of Orwell's essays and a certificate\n\n**What you'll do:**\n- Write a piece on the theme 'Acts of Courage' in any form, up to 1,000 words (Years 7 to 11) or 1,500 words (Years 12 and 13)\n- Optionally submit a first draft by 3 March 2027 for feedback, then revise and submit your final entry\n- Submit online as an anonymous PDF titled with your entry's name\n\n**Key dates:**\n- Feedback deadline: 3 March 2027, 23:59 BST\n- Final entries close 28 April 2027, 23:59 BST\n- Winners announced at the Orwell Prize ceremony in London, June 2027",
+      "funders": {
+        "primary": {
+          "id": "aef77aee-f6b2-531f-8c80-a98cc63dba06",
+          "name": "The Orwell Foundation"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-04-28",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.orwellfoundation.com/the-orwell-youth-prize/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "competition"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://www.orwellfoundation.com/the-orwell-youth-prize/about/enter-the-orwell-youth-prize/"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Europe/London"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "none"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 11,
+            "max": 19
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Free personalised feedback on a first draft if you enter by 3 March 2027",
+            "Winners: £100 cash prize, a certificate, and Orwell's complete works for you and your school (Penguin Books)",
+            "One winning entry published in print in The Observer; all winning entries published digitally",
+            "Selected winners invited to The Observer's Journalism School for 2027",
+            "Winners and runners up invited to the June 2027 ceremony in London and to join the Orwell Youth Fellows",
+            "Runners up: a copy of Orwell's essays and a certificate"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Secondary school and college students aged 11 to 19, in Years 7 to 13 (or equivalent), at school in the UK or studying a British curriculum abroad, including the International Baccalaureate."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Aged 11 to 19 on 28 April 2027",
+            "In full-time education in England, Northern Ireland, Scotland or Wales, or an international student outside the UK studying a British curriculum (GCSEs, iGCSEs, A or AS Levels, International Baccalaureate, BTEC, National 5s, Highers or Advanced Highers)",
+            "Entrants aged 12 or under on the closing date need a parent or guardian's consent",
+            "One entry per person per year; pairs and small groups may enter together",
+            "Entries must be original, in English, unpublished and not prize winners elsewhere",
+            "Entry is online only, through the official form"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-03",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.719Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.719Z"
+    },
+    {
+      "id": "e2cc67db-c9cb-57cf-8b22-b39addb6138f",
+      "title": "Beamline for Schools 2027",
+      "status": {
+        "value": "open"
+      },
+      "description": "Beamline for Schools is a physics competition run by CERN, the European Organization for Nuclear Research, with DESY in Hamburg and the ELSA accelerator at the University of Bonn. High school teams from anywhere in the world write a proposal of up to 1,000 words for an experiment they want to run on a particle accelerator beamline. The five best teams travel to CERN, DESY or ELSA for about two weeks to carry out their experiment alongside scientists, with travel, accommodation and meals paid.",
+      "funders": {
+        "primary": {
+          "id": "76382c51-a112-5a9c-aad3-7e2ded27ebd1",
+          "name": "CERN"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-03-12",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://beamlineforschools.cern/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "competition"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://beamlineforschools.cern/how-to-take-part"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Europe/Zurich"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 16,
+            "max": 19
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "For the 5 winning teams: about two weeks at CERN (two teams), DESY (two teams) or ELSA (one team) to run your own experiment",
+            "Full costs covered for winners, including travel, accommodation and meals",
+            "Time working with scientists before the visit to refine the experiment",
+            "Up to 50 shortlisted teams receive special prizes and printed certificates",
+            "Prizes for the 3 best videos and optical telescopes for the 15 best outreach proposals",
+            "A digital participation certificate for every valid proposal"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Teams of high school students anywhere in the world who are curious about physics. No particle physics background is expected; the organisers judge feasibility, scientific method, motivation and creativity."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Open to students worldwide who are in high or secondary school, or in the gap between finishing school and starting university, when the proposal is submitted",
+            "The terms say the competition is intended for students aged 16 to 19",
+            "Students under 16 can join a team (anonymously or with parental consent), but only members aged 16 or over on the first day of the visit can travel if the team wins",
+            "Teams need at least 5 members to be eligible to win the trip; up to 9 students and 2 coaches are invited",
+            "Each team must be represented by an adult coach, often a teacher but it can be a mentor, parent or university student; coaches accompany winning teams for the whole stay",
+            "Students may come from different schools or countries",
+            "Proposals must be in English and written by the students themselves",
+            "Individuals or teams under 5 may submit and can be shortlisted, but cannot win the trip"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-06",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.720Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.720Z"
+    },
+    {
+      "id": "d08738e7-f9fa-5f21-8166-bc5a2f5ecc12",
+      "title": "Slingshot Challenge 2027",
+      "status": {
+        "value": "open"
+      },
+      "description": "The National Geographic Society's Slingshot Challenge asks young people aged 13 to 18, anywhere in the world, to spot an environmental problem in their own community and pitch a solution in a one-minute video. A selection panel picks a small number of entries for unrestricted cash awards of up to US$10,000 to help bring the idea to life. The challenge is supported by Allen Family Philanthropies and the RBC Foundation.",
+      "funders": {
+        "primary": {
+          "id": "61342125-2660-573f-9b2e-cd666ac91a31",
+          "name": "National Geographic Society"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-05",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.nationalgeographic.org/explore/programs/slingshot/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "competition"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://slingshot.videosforchange.org/signup"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/New_York"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 13,
+            "max": 18
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Top Honors Award: US$10,000 in funding for a small number of entries, split evenly among team members",
+            "Distinguished Achievement Award: US$5,000 for a small number of entries",
+            "Significant Achievement Award: US$1,000 for a small number of entries",
+            "Honorable Mention, People's Choice and National Geographic Explorer Connection awards",
+            "Award recipients join a global alumni community that keeps working with the Society on leadership and action for the planet",
+            "Every participant who submits receives a digital certificate and an invitation to a virtual recognition event",
+            "Free virtual Solution Design Labs and bilingual office hours with Society staff and National Geographic Explorers"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Young people aged 13 to 18 from any country who want to pitch a local environmental solution, first timers and long time activists alike."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Aged 13 to 18 at the time of submission",
+            "Open to youth in any country",
+            "Individuals or teams of up to six, with every team member aged 13 to 18",
+            "Under 18s need consent from a parent or guardian, or an educator confirming parental consent",
+            "Video in English or Spanish, no longer than one minute and no larger than 200 MB, portrait or landscape",
+            "All content original or copyright free; AI generated images, video or scripts are discouraged",
+            "Past participants may enter again if still eligible by age and not a previous funding award recipient"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-02",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.720Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.720Z"
+    },
+    {
+      "id": "5b63d808-450c-5f98-86c6-4ef8fab1372a",
+      "title": "Microsoft Imagine Cup Startup Competition",
+      "status": {
+        "value": "open"
+      },
+      "description": "Imagine Cup is Microsoft's global startup competition, now run by Microsoft for Startups for its 25th year. Early-stage startups building software on Microsoft Azure compete in seven categories, including a dedicated Student Startup category for teams whose founders are all enrolled students. The overall champion takes home US$250,000 in cash and US$1,000,000 in Azure startup credits.",
+      "funders": {
+        "primary": {
+          "id": "d3525523-0937-56c5-8eee-6257185334ec",
+          "name": "Microsoft (Microsoft for Startups)"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-28",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://imaginecup.microsoft.com/en-us",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "competition"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://www.microsoft.com/en-us/startups/imaginecup2027"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/Chicago"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "partial"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Champion: US$250,000 cash, US$1,000,000 in Azure startup credits and a mentoring session with a Microsoft executive",
+            "Second place: US$50,000 cash and US$350,000 in credits; third place: US$25,000 cash and US$350,000 in credits",
+            "Top Student Startup: US$25,000 cash, US$250,000 in credits and an invitation to present at the World Championship",
+            "Category winners and the Top 20: recognition, a Microsoft executive mentoring session, social and blog features and a place in Microsoft's Startups to Watch report",
+            "Every eligible participant: US$1,000 in starter Azure credits, rising to US$5,000 on Microsoft for Startups approval and up to US$150,000 based on verified Azure usage"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Founders of early-stage software startups (pre-seed to Series B) anywhere Azure is available, including student founders through the Student Startup category."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Each team member must be at least 18 at the time of entry; those under the age of majority where they live need a parent or guardian to agree to the rules",
+            "The startup must be a registered legal entity founded on or after November 2, 2024",
+            "Pre-seed through Series B only; no Series C or later funding",
+            "Headquartered in a country where Azure services are available; not more than US$350,000 in lifetime free startup credits",
+            "Not an educational institution, government organisation, consultancy or agency",
+            "Not based in, organised in, headquartered in or operating from Cuba, Iran, North Korea, or the Crimea, Donetsk or Luhansk regions of Ukraine, or otherwise barred by US sanctions or export controls",
+            "Up to four official team members; previous Imagine Cup winners cannot enter",
+            "By February 28, 2027 the solution must use at least 10 Azure services, each showing at least US$1 of usage, on the Azure subscription you submit",
+            "Student Startup category: every founding team member must be enrolled at an accredited high school, college or university (home schools included) at some point between September 30, 2026 and May 31, 2027",
+            "One entry per startup, in one category, submitted in English"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-13",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.721Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.721Z"
+    },
+    {
+      "id": "76cce69e-ea3d-5f04-ae49-3a9502033b77",
+      "title": "EF Hult Prize Student Startup Competition",
+      "status": {
+        "value": "open"
+      },
+      "description": "The EF Hult Prize, run by the Hult Prize Foundation, is a year-long competition for university students who build for-profit startups that support at least one UN Sustainable Development Goal. Teams of 2 to 4 students enter through a local competition on their campus or, where their university has none, through the online Open Application. One team wins USD 1M in seed funding at the Global Finals in September.",
+      "funders": {
+        "primary": {
+          "id": "dc24d335-a21b-5191-bd9a-46a8ae86313f",
+          "name": "Hult Prize Foundation"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-28",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.hultprize.org/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "competition"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://www.hultprize.org/register"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "UTC"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "partial"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A shot at USD 1M in seed investment for the winning startup, paid in milestones; the Hult Prize Foundation takes a warrant for 10% of the company's equity in return",
+            "Mentorship, workshops and a learning hub as you advance through the rounds",
+            "For up to 90 teams, a Digital Incubator in June and July with a dedicated mentor",
+            "For up to 25 teams, a month of intensive mentorship at Ashridge House in London, with investor pitch opportunities",
+            "Access to perks, scholarship opportunities, investment connections and a global alumni network"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "University and college students worldwide, undergraduate to PhD, building a for-profit startup with a social or environmental purpose. Existing ventures at any stage can compete."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Teams of 2 to 4 members",
+            "Every member at least 18 years old by February 28, 2027",
+            "Every member enrolled in an undergraduate, graduate, postgraduate or PhD/DPhil degree programme when applying, or graduated on or after September 2026",
+            "The startup must be for-profit and support at least one UN Sustainable Development Goal",
+            "Team members on the application must own at least 51% of the company",
+            "If your university runs a local Hult Prize competition you must enter through it; the Open Application is for teams without one, and for Campus Directors",
+            "All submissions in English"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-13",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.721Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.721Z"
+    },
+    {
+      "id": "47ccf937-4cc9-5628-bc52-caba40369bbe",
+      "title": "2027 International Young Eco-Hero Awards",
+      "status": {
+        "value": "open"
+      },
+      "description": "Action For Nature, a US-based nonprofit, has run the International Young Eco-Hero Awards every year since 2003 to recognise young people aged 8 to 16 anywhere in the world who have carried out their own environmental projects. Applicants describe a self-initiated project of at least six months in an online form, and a panel of independent judges with environmental experience picks the year's winners.",
+      "funders": {
+        "primary": {
+          "id": "0d0e2742-bff6-5386-b96e-892ebe175bec",
+          "name": "Action For Nature"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-28",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://actionfornature.org/eco-hero-awards",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "award"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://actionfornature.org/eco-hero-awards/application-form"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "UTC"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 8,
+            "max": 16
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A cash prize of up to $1,000",
+            "A certificate of achievement",
+            "Public recognition on Action For Nature's website and a media press release",
+            "Access to the Eco-Hero Alumni Network programmes and Facebook group",
+            "Three named Special Awards, including one for environmental justice work"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Young people aged 8 to 16 anywhere in the world who have led an action-based environmental project of their own: habitat restoration, wildlife protection, advocacy, environmental health or research."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Aged 8 to 16 on February 28, 2027",
+            "Project focused on environmental health, advocacy, research or protecting the natural world",
+            "Action-based and self-initiated, not an assignment from a teacher or other adult",
+            "Project ran at least 6 months and is close to completion or was completed within the last year",
+            "Invention projects must have been trialled before applying",
+            "Science fair or scouting badge projects count only with additional action, outreach or study beyond the original scope",
+            "Not accepted: projects about domestic or confined animals, and compositions, reports or purely academic submissions",
+            "Previous winners, immediate relatives of AFN board members, and reading panel members or judges cannot apply",
+            "Application in English; a parent or guardian must sign"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-01",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.722Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.722Z"
+    },
+    {
+      "id": "b4981a3f-6710-5acd-9033-4cb03046ddfb",
+      "title": "Surrey & White Rock Top 25 Under 25 Awards (2027)",
+      "status": {
+        "value": "open"
+      },
+      "description": "The Surrey & White Rock Board of Trade in British Columbia recognises 25 people aged 25 or under each year who are driving change through business, entrepreneurship or community projects in Surrey and White Rock. Winners are honoured at an awards reception with community and business leaders. The award is recognition only: the Board of Trade's pages describe no cash prize.\n\n**What you get:**\n- Recognition as one of 25 Top 25 Under 25 winners for 2027\n- Your award presented at a networking reception with Surrey and White Rock business and community leaders\n- A winner profile published by the Board of Trade\n\n**What you'll do:**\n- Complete and sign the nomination form, yourself or through a nominator\n- Answer six written questions on your project, achievements, leadership, community involvement, education and what makes you stand out\n- Send a high resolution headshot and a reference letter from your organisation\n\n**Key dates:**\n- Nominations close February 17, 2027\n\n**More information:**\n- Questions go to Rhona Doria, Events and Sponsorship Coordinator, rhona@swrbot.com, 604-634-0344",
+      "funders": {
+        "primary": {
+          "id": "ce16fadb-9b50-5977-b3ab-707da969003f",
+          "name": "Surrey & White Rock Board of Trade"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-17",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://swrbot.com/events/surrey-white-rock-top-25-under-25-awards-2/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "award"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://swrbot.com/wp-content/uploads/2026/08/Top25NominationForm_2027_fillable.pdf"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "UTC"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "none"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "max": 25
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "countries": [
+              "CA"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": true
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Recognition as one of 25 Top 25 Under 25 winners for 2027",
+            "Award presentation at a networking reception with local business and community leaders",
+            "A winner profile published by the Board of Trade"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Young people aged 25 or under, including students, who run or contribute to a business or community project in or for Surrey or White Rock, British Columbia, or who work in the local business community."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Working on, or have worked on, a business or community project in Surrey or White Rock (students included), and/or working in the Surrey or White Rock business community, and/or contributing or having recently contributed to a business or community project there",
+            "Must be 25 years of age or younger before April 1, 2027",
+            "Elected officials are not eligible",
+            "Previous winners cannot be nominated again for three years",
+            "Submission needs the signed form, answers to all six questions in a separate document, a headshot of at least 300 dpi, and a reference letter from the nominee's organisation"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-05",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.722Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.722Z"
+    },
+    {
+      "id": "6cccb5f7-d97f-5086-a9df-d14607248f96",
+      "title": "Generation Regen Challenge 2027: presented by BMO",
+      "status": {
+        "value": "open"
+      },
+      "description": "One Young World and Founding Partner BMO run the Generation Regen Challenge, which funds young leaders whose non-profits, charities and social enterprises are working on regenerative and sustainable agriculture in Canada and the U.S. Two winners receive $60,000 grants and four finalists receive $20,000 grants for a project their organisation delivers, plus a fully funded place at the One Young World Summit 2027 in Tokyo.",
+      "funders": {
+        "primary": {
+          "id": "7dc5c462-79f8-5aa9-9562-936f17605180",
+          "name": "One Young World"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-24",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.oneyoungworld.com/scholarship/generation-regen-challenge-2027-presented-bmo",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "grant"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://apply.oneyoungworld.com/scholarship/form/generation-regen-challenge-2027"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "UTC"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18,
+            "max": 35
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Two Challenge Winners: grants of $60,000 to support their projects",
+            "Four Challenge Finalists: grants of $20,000 to support their projects",
+            "Full scholarship to the One Young World Summit 2027, Tokyo, 28 September to 1 October 2027, inclusive of return flights, accommodation and catering",
+            "Lifelong membership to the One Young World Ambassador Community",
+            "Peer mentorship with 2026 Challenge recipients"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Young founders and leaders (18 to 35) of registered Canadian non-profits or charities, U.S. 501(c)(3)s, or Canadian or U.S. social enterprises working on regenerative or sustainable agriculture. The application is submitted by the organisation's leader."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Be between 18 and 35 years of age",
+            "Lead a non-profit, charity, social enterprise or purpose focused start-up, and submit the application yourself as its leader (for example Founder, Co-founder, CEO or Chairperson)",
+            "Organisation must be a registered Canadian non-profit or charity, a registered U.S. 501(c)(3), or a social enterprise registered in Canada or the U.S. (social enterprises must propose a social purpose project and use 100 percent of grant funds on it)",
+            "Organisation must have been registered for at least one year by 5 November 2026",
+            "Project must be delivered by your organisation and based in and focused on Canada and/or the U.S.; it can be existing or new",
+            "Organisation must have an operational bank account that can receive grant funds and be able to provide audited financial statements",
+            "One application per organisation; applications in English or French",
+            "Not eligible: projects outside Canada and the U.S., funds for individuals working outside an organisation, partisan or politically affiliated programmes, discriminatory programmes"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-09",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.723Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.723Z"
+    },
+    {
+      "id": "0fda79cb-6e54-5803-b64d-0ff55ec71634",
+      "title": "Erasmus+ Youth Exchanges Grant for UK Youth Groups",
+      "status": {
+        "value": "open"
+      },
+      "description": "Erasmus+, the European Union's programme for education, training, youth and sport, is open to UK organisations again from the 2027 call, with the British Council acting as the UK National Agency. Its Youth Exchanges strand funds youth organisations and informal groups of young people to bring together groups aged 13 to 30 from at least two countries for 5 to 21 days of non-formal learning on a topic they choose. The UK organisation that coordinates the project applies to the UK National Agency for the grant.",
+      "funders": {
+        "primary": {
+          "id": "ec00ad65-9689-5457-98a8-22bdd35448e3",
+          "name": "European Commission (Erasmus+), delivered in the UK by the British Council as UK National Agency"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-11",
+          "time": "12:00:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "grant"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://www.gov.uk/government/publications/the-erasmus-programme/erasmus-programme-guidance-for-youth-projects"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Europe/Brussels"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "full"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 13,
+            "max": 30
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "countries": [
+              "GB"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": true
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A grant covering organisational support, activity costs, travel, food and accommodation for all participants",
+            "Extra funding for participants with disabilities, additional learning needs or from disadvantaged backgrounds",
+            "As a guideline, youth exchange projects in 2024 received between EUR 6,000 and EUR 60,000",
+            "A Youthpass certificate for every participant, recognising what they learned",
+            "Optional preparatory visit to the receiving country to set up the exchange"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "UK youth organisations, non-profits, NGOs, national youth councils, local public authorities and informal groups of young people that want to run an international exchange. Individual young people take part through a group or organisation rather than applying alone."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Applicant is a UK organisation active in the youth field (non-profit, NGO, national youth council, local, regional or national public authority) or an informal group of young people",
+            "At least two participating organisations from different countries, one sending and one receiving",
+            "Participants aged 13 to 30 and resident in one of the countries involved",
+            "Group leaders at least 18 years old",
+            "16 to 60 participants per activity; the exchange lasts 5 to 21 days excluding travel",
+            "Apply to the National Agency of the country where the applicant is established; one organisation can be in at most 5 applications per deadline in this action",
+            "Organisation must register for an OID (Organisation Identification Number) in the Organisation Registration System",
+            "Activities cannot take place in Belarus or Russia"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-21",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.723Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.723Z"
+    },
+    {
+      "id": "410ed24f-008f-5372-b97b-5d342d1c50ce",
+      "title": "NASA OSTEM Internships, Summer 2027 Session",
+      "status": {
+        "value": "open"
+      },
+      "description": "NASA's Office of STEM Engagement runs paid internships that put college students, and high school seniors heading to college, on real NASA projects at centres across the country, working with NASA mentors. The Summer 2027 session runs for 10 weeks, from 7 June to 13 August 2027. NASA offers these to more than 2,000 students a year, and non-STEM majors can apply too.",
+      "funders": {
+        "primary": {
+          "id": "6b8a829a-61fe-5891-9b6b-f591f7f24284",
+          "name": "NASA Office of STEM Engagement"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-03-01",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.nasa.gov/learning-resources/internship-programs/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "internship"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://stemgateway.nasa.gov/public/s/explore-opportunities"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/New_York"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "partial"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "countries": [
+              "US"
+            ]
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": true
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A stipend award, set by your academic level and the length of the session",
+            "Hands-on work on a NASA project with guidance from a NASA mentor",
+            "Technical skills and career readiness experience at a NASA centre"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "US citizens in college or graduate school, or high school seniors graduating before the summer session, who want hands-on experience at NASA in STEM or non-STEM fields."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "US citizen",
+            "Cumulative GPA of 3.0 or higher on a 4.0 scale",
+            "At least 18 years old by the published start date of the session",
+            "A high school graduate (summer session only) or a full-time or part-time undergraduate or graduate student",
+            "Enrolled in a certificate or degree programme accredited by a recognised accrediting organisation of the US Department of Education; US citizens at foreign institutions are not eligible",
+            "Recent graduates may apply for the four sessions immediately following graduation",
+            "STEM and non-STEM majors are both eligible"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-04",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.724Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.724Z"
+    },
+    {
+      "id": "80cc9676-fa95-5b5a-9bad-e0cbd8a71265",
+      "title": "Global Youth Climate Summit 2027",
+      "status": {
+        "value": "open"
+      },
+      "description": "The Global Youth Leadership Center, a US nonprofit, is bringing 500 young leaders together at the Hong Kong University of Science and Technology from March 10 to 13, 2027, with 100 places in person and 400 online. This year's theme, From Pledges to Proof, is about climate solutions that already work: delegates learn from scientists, companies and young innovators, build leadership skills, and can compete for one of ten USD 1,000 Youth Climate Champion grants to launch a project at home. Online places are free, and in-person places are free for Hong Kong and Mainland residents; international in-person delegates pay a USD 400 fee if selected.",
+      "funders": {
+        "primary": {
+          "id": "76a2a464-c9b7-5329-883f-5b9242b37293",
+          "name": "Global Youth Leadership Center"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-01-31",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://gylc.org/summit2027/",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "conference"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://form.123formbuilder.com/6228630/global-youth-climate-summit-2027-application-form"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "Asia/Hong_Kong"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "none"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 18,
+            "max": 32
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "Four days of plenaries, leadership masterclasses, climate action workshops and panels, in person at HKUST or live online",
+            "In person: a field visit to Kadoorie Farm and Botanic Garden and a networking dinner at HKUST",
+            "Online: all sessions live plus six virtual panels, free",
+            "A certificate if you attend all sessions",
+            "A chance at one of ten USD 1,000 Youth Climate Champion grants, plus mentoring, to launch a climate project at home",
+            "For international in-person delegates, the USD 400 fee covers three nights in a shared room at The Royal Garden hotel in Kowloon, daily transport to HKUST, meals during sessions, the field visit and a delegate kit",
+            "Selected international delegates receive an invitation letter for their visa application"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Young people aged 18 to 32 from any country and any field who want to learn climate solutions and lead action in their communities. No climate science background is needed."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Aged 18 to 32 on March 10, 2027",
+            "Open to applicants from any country and any field; no climate science background needed",
+            "A short statement of up to 300 words on the climate solution you most want to learn about",
+            "Optional project proposal of up to 500 words for the Youth Climate Champion grants; you must be a delegate, in person or online, to be considered",
+            "In person: 100 places, 60 for Hong Kong and the Chinese Mainland and 40 international",
+            "International in-person delegates pay a non-refundable USD 400 fee and their own flights, visas, airport transfers, two dinners and travel insurance, which is required; limited financial aid is available",
+            "Selection is on commitment to climate action, leadership potential and how you plan to use what you learn, balancing regions and backgrounds"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-11-10",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.726Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.726Z"
+    },
+    {
+      "id": "a955d770-3913-5c44-8083-2040f1b6dd8b",
+      "title": "Global Citizens Challenge 2027",
+      "status": {
+        "value": "open"
+      },
+      "description": "Your Big Year, a youth training programme run by International Connector from San Francisco and The Hague, runs the Global Citizens Challenge, a free four-day virtual exchange held every February since 2020. Up to 200 young people aged 15 to 20 from around the world meet online for panels, pen pal sessions and collaborative work, building cross-cultural, digital and leadership skills. The 2027 challenge runs February 25 to 28, 2027, and it is free for everyone accepted.",
+      "funders": {
+        "primary": {
+          "id": "abb3a32c-2867-5793-bd5f-5efcb63f2b07",
+          "name": "Your Big Year (International Connector)"
+        }
+      },
+      "keyDates": {
+        "closeDate": {
+          "name": "Application deadline",
+          "eventType": "singleDate",
+          "date": "2027-02-24",
+          "time": "23:59:00"
+        }
+      },
+      "acceptedApplicantTypes": [
+        {
+          "value": "individual"
+        }
+      ],
+      "source": "https://www.yourbigyear.com/global-citizens-challenge",
+      "customFields": {
+        "opportunityType": {
+          "name": "opportunityType",
+          "fieldType": "string",
+          "value": "workshop"
+        },
+        "applyUrl": {
+          "name": "applyUrl",
+          "fieldType": "string",
+          "value": "https://forms.monday.com/forms/e7aa7ec37d999b505be357e26ff717ce?r=use1"
+        },
+        "deadlineTimezone": {
+          "name": "deadlineTimezone",
+          "fieldType": "string",
+          "value": "America/Los_Angeles"
+        },
+        "applicationFee": {
+          "name": "applicationFee",
+          "fieldType": "object",
+          "value": {
+            "amount": "0",
+            "currency": "USD"
+          }
+        },
+        "fundingLevel": {
+          "name": "fundingLevel",
+          "fieldType": "string",
+          "value": "none"
+        },
+        "ageRange": {
+          "name": "ageRange",
+          "fieldType": "object",
+          "value": {
+            "min": 15,
+            "max": 20
+          }
+        },
+        "eligibleLocations": {
+          "name": "eligibleLocations",
+          "fieldType": "object",
+          "value": {
+            "global": true
+          }
+        },
+        "locationsAreHardEligibility": {
+          "name": "locationsAreHardEligibility",
+          "fieldType": "boolean",
+          "value": false
+        },
+        "benefits": {
+          "name": "benefits",
+          "fieldType": "array",
+          "value": [
+            "A free place in a four-day virtual cultural exchange with peers from around the world (young people from 106 countries have taken part across eight challenges)",
+            "Live panels and talks with professionals, including on travel, tourism and future careers",
+            "Practice in cross-cultural collaboration, digital communication, leadership and social impact",
+            "Access to the self-directed Your Big Year Fellowship Course"
+          ]
+        },
+        "audience": {
+          "name": "audience",
+          "fieldType": "string",
+          "value": "Young people aged 15 to 20 anywhere in the world who want to meet peers from other cultures. No travel experience or special credentials are needed; the organisers say they value fit with their mission over traditional credentials. Educators, programme leaders, organisations and parents can also sign up a class or group."
+        },
+        "eligibility": {
+          "name": "eligibility",
+          "fieldType": "array",
+          "value": [
+            "Aged 15 to 20",
+            "Open to young people worldwide",
+            "Applicants under 18 need parent or guardian approval",
+            "English is the main language of the programme, though other languages are welcome in breakout groups and chat",
+            "You need your own laptop, tablet or phone with an internet connection"
+          ]
+        },
+        "languages": {
+          "name": "languages",
+          "fieldType": "array",
+          "value": [
+            "en"
+          ]
+        },
+        "verification": {
+          "name": "verification",
+          "fieldType": "object",
+          "value": {
+            "checkedBy": "Leaders of Today",
+            "checkedAt": "2026-12-02",
+            "method": "organiser-site"
+          }
+        }
+      },
+      "createdAt": "2026-12-10T23:53:18.726Z",
+      "lastModifiedAt": "2026-12-10T23:53:18.726Z"
+    }
+  ],
+  "paginationInfo": {
+    "page": 1,
+    "pageSize": 20,
+    "totalItems": 20,
+    "totalPages": 1
+  }
+}

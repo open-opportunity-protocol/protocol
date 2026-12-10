@@ -1,0 +1,34 @@
+{
+  "type": "FairnessReport",
+  "roundId": "round-2027-01",
+  "note": "Invented data for illustration.",
+  "groupsMonitored": [
+    "applicationLanguage",
+    "countryIncomeLevel"
+  ],
+  "byGroup": [
+    {
+      "group": "applicationLanguage",
+      "value": "non-native-english",
+      "count": 206,
+      "meanTotal": 3.19,
+      "shortlistRate": 0.039
+    },
+    {
+      "group": "applicationLanguage",
+      "value": "native-english",
+      "count": 394,
+      "meanTotal": 3.57,
+      "shortlistRate": 0.165
+    }
+  ],
+  "checks": [
+    {
+      "id": "shortlist-ratio",
+      "group": "applicationLanguage",
+      "rule": "four-fifths",
+      "result": "flag",
+      "detail": "Shortlist rate for non-native English applicants is 0.24 of the highest group."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "open-opportunity-protocol",
+  "version": "0.1.0",
+  "description": "An open protocol for youth opportunities and applications, built on CommonGrants",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "@common-grants/sdk": "^0.9.1",
+    "zod": "^4.6.7"
+  }
+}

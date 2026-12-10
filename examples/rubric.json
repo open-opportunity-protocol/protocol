@@ -1,0 +1,33 @@
+{
+  "type": "Rubric",
+  "id": "9a1b2c3d-0000-4000-8000-000000000101",
+  "opportunityId": "d097e592-acdc-5738-abf5-e961d09781ee",
+  "criteria": [
+    {
+      "id": "impact",
+      "label": "Evidence of impact",
+      "scale": {
+        "min": 1,
+        "max": 5
+      },
+      "weight": 0.5,
+      "guidance": "Look for a specific change the applicant made and how they know it happened."
+    },
+    {
+      "id": "fit",
+      "label": "Fit with the programme",
+      "scale": {
+        "min": 1,
+        "max": 5
+      },
+      "weight": 0.5,
+      "guidance": "Does the applicant say which part of the programme helps their next step?"
+    }
+  ],
+  "blindedFields": [
+    "contact.name",
+    "contact.email",
+    "contact.dateOfBirth",
+    "education[].institution"
+  ]
+}

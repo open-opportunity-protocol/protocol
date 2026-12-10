@@ -1,0 +1,28 @@
+{
+  "type": "ReviewResult",
+  "applicationId": "3f6c1d2e-0000-4000-8000-000000000001",
+  "rubricId": "9a1b2c3d-0000-4000-8000-000000000101",
+  "reviewer": {
+    "kind": "ai-assisted",
+    "tool": "example-reviewer",
+    "model": "example-model",
+    "version": "2026-12-01"
+  },
+  "scores": [
+    {
+      "criterionId": "impact",
+      "score": 4,
+      "rationale": "Names a 40-person coding club the applicant started and its growth from January to June (oo:leadership)."
+    },
+    {
+      "criterionId": "fit",
+      "score": 3,
+      "rationale": "Links the programme to a plan to study public health but does not say which part of the programme helps (oo:goals)."
+    }
+  ],
+  "total": 3.5,
+  "flags": [],
+  "humanDecision": {
+    "required": true
+  }
+}

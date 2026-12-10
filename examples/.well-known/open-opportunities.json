@@ -1,0 +1,7 @@
+{
+  "protocol": "open-opportunity",
+  "version": "0.1",
+  "feeds": [
+    "https://example.org/opportunities/feed.json"
+  ]
+}
